@@ -19,6 +19,7 @@ app/
   tracker.js            Practice tracking: learners, per-learner keys, active time, event outbox, sending
   report.html / report.js  Parent report page (weekly goals, activity, words she keeps missing)
   speed.html            Speed drill (timed multiplication/division practice)
+  snowbi/               The parents' dashboard of the Snowbi app. BUILT from the private repo english-practice2 (node tools/build_dashboard.js there) — do not edit here. Holds no address and no key: it gets them from a setup link.
   snowbi-export.html / snowbi-export.js  One-time helper for a parent: copies the browser game's progress (same site address) as text for the Snowbi app. Not linked from anywhere; no tracking.
 content/
   manifest.json         Topic registry with grades array and topic list
