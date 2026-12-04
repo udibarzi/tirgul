@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>העברת ההתקדמות ל-Snowbi</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif; background: #eaf4ff; color: #141b34; line-height: 1.5; }
+    main { max-width: 520px; margin: 0 auto; padding: 22px 16px 40px; }
+    h1 { font-size: 1.6rem; margin: 0 0 6px; }
+    p { margin: 8px 0; }
+    .card { background: #fff; border: 2.5px solid #141b34; border-radius: 16px; padding: 12px 14px; margin: 14px 0; }
+    .card b { font-size: 1.1rem; }
+    .card span { display: block; color: #55607d; font-size: .95rem; }
+    button { font: inherit; font-weight: 700; width: 100%; padding: 15px; margin: 8px 0; border: 2.5px solid #141b34; border-radius: 16px; box-shadow: 0 4px 0 #141b34; background: #fff; color: #141b34; }
+    button.main { background: #ff9f43; font-size: 1.15rem; }
+    button:active { transform: translateY(3px); box-shadow: 0 1px 0 #141b34; }
+    ol { padding-inline-start: 22px; margin: 8px 0; }
+    li { margin: 6px 0; }
+    textarea { display: none; width: 100%; height: 130px; margin-top: 10px; font-size: .75rem; direction: ltr; border: 2px solid #141b34; border-radius: 12px; padding: 8px; box-sizing: border-box; }
+    .ok { color: #0a7a4d; font-weight: 700; min-height: 1.5em; }
+    .small { color: #55607d; font-size: .9rem; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>העברת ההתקדמות ל-Snowbi</h1>
+    <div id="found" class="hidden">
+      <p>זו ההתקדמות שנמצאה בדפדפן הזה:</p>
+      <div id="list"></div>
+      <button class="main" id="copy">העתקת ההתקדמות</button>
+      <p class="ok" id="msg" role="status"></p>
+      <p><b>ואז, באפליקציית Snowbi באותו טלפון:</b></p>
+      <ol>
+        <li>במסך הראשון — זה עם השמות — נוגעים למטה ב״העברת ההתקדמות למכשיר אחר״.</li>
+        <li>נוגעים ב״הדבקת טקסט״, לוחצים לחיצה ארוכה בתיבה ובוחרים ״הדבקה״.</li>
+        <li>נוגעים ב״להעביר״.</li>
+      </ol>
+      <p class="small">שום דבר לא נשלח לשום מקום: הטקסט נשאר בטלפון. המשחק בדפדפן נשאר כמו שהוא.</p>
+      <button id="share" class="hidden">שליחה לטלפון אחר</button>
+      <button id="show">להראות את הטקסט — להעתקה ידנית</button>
+      <textarea id="text" readonly></textarea>
+    </div>
+    <div id="none" class="hidden">
+      <p><b>לא נמצאה התקדמות של המשחק בדפדפן הזה.</b></p>
+      <p>פותחים את הדף הזה באותו טלפון ובאותו דפדפן שבו משחקים במשחק — בדרך כלל Chrome — ולא בחלון גלישה בסתר.</p>
+    </div>
+  </main>
+  <script src="snowbi-export.js?v=20261204a"></script>
+  <script>
+    (function () {
+      'use strict';
+      var $ = function (id) { return document.getElementById(id); };
+      var r = { count: 0, text: '', players: [] };
+      try { r = window.SnowbiExport.build(window.localStorage); } catch (e) { /* shown as "not found" */ }
+      if (!r.count) { $('none').classList.remove('hidden'); return; }
+      $('found').classList.remove('hidden');
+      r.players.forEach(function (p) {
+        var card = document.createElement('div'), b = document.createElement('b'), s = document.createElement('span');
+        card.className = 'card';
+        b.textContent = p.name;
+        s.textContent = p.xp + ' נקודות ניסיון · ' + p.coins + ' מטבעות · ' + p.stages + ' שלבים';
+        card.appendChild(b); card.appendChild(s); $('list').appendChild(card);
+      });
+      var text = $('text');
+      text.value = r.text;
+      var done = function () { $('msg').textContent = 'הועתק ✓ עכשיו פותחים את Snowbi'; };
+      var manual = function () {
+        text.style.display = 'block'; text.focus(); text.select();
+        try { if (document.execCommand('copy')) { done(); return; } } catch (e) { /* the text is selected for a manual copy */ }
+        $('msg').textContent = 'הטקסט מסומן למטה: לוחצים עליו לחיצה ארוכה ובוחרים ״העתקה״';
+      };
+      $('copy').onclick = function () {
+        try { navigator.clipboard.writeText(r.text).then(done, manual); } catch (e) { manual(); }
+      };
+      $('show').onclick = function () { text.style.display = 'block'; text.focus(); text.select(); };
+      if (navigator.share) {
+        $('share').classList.remove('hidden');
+        $('share').onclick = function () { navigator.share({ text: r.text }).catch(function () { /* cancelled */ }); };
+      }
+    })();
+  </script>
+</body>
+</html>
