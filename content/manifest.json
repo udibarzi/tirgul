@@ -416,6 +416,17 @@
       "itemCount": 47
     },
     {
+      "id": "ladder-b2-04",
+      "name": "סלנג אמריקאי של יום־יום",
+      "icon": "😎",
+      "description": "סלנג אמריקאי של יום־יום, בלי מילים גסות — my bad, I'm beat, grab a bite",
+      "type": "vocab",
+      "subject": "english",
+      "track": "ladder",
+      "ladder": {"level": "B2", "unit": 4},
+      "itemCount": 53
+    },
+    {
       "id": "ladder-c1-01",
       "name": "שיחת חולין ותגובות",
       "icon": "💬",
@@ -535,6 +546,17 @@
       "track": "ladder",
       "ladder": {"level": "C1", "unit": 11},
       "itemCount": 50
+    },
+    {
+      "id": "ladder-c1-12",
+      "name": "סלנג של סדרות ורשתות",
+      "icon": "📱",
+      "description": "מה ששומעים בסדרות וברשתות, בלי מילים גסות — ghost, low-key, a no-brainer",
+      "type": "vocab",
+      "subject": "english",
+      "track": "ladder",
+      "ladder": {"level": "C1", "unit": 12},
+      "itemCount": 51
     }
   ]
 }

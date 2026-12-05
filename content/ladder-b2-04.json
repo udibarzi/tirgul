@@ -1,0 +1,268 @@
+{
+  "id": "ladder-b2-04",
+  "name": "סלנג אמריקאי של יום־יום",
+  "icon": "😎",
+  "version": "1.0.0",
+  "type": "vocab",
+  "ladder": {
+    "level": "B2",
+    "unit": 4
+  },
+  "questionsPerSession": 20,
+  "words": [
+    {
+      "en": "what's up",
+      "he": "מה קורה? מה נשמע?"
+    },
+    {
+      "en": "my bad",
+      "he": "טעות שלי, סליחה"
+    },
+    {
+      "en": "awesome",
+      "he": "מעולה, מדהים"
+    },
+    {
+      "en": "cool",
+      "he": "מגניב — וגם: בסדר, מקובל עליי"
+    },
+    {
+      "en": "you guys",
+      "he": "אתם, חבר׳ה — כשפונים לכמה אנשים"
+    },
+    {
+      "en": "dude",
+      "he": "אחי, גבר — כשפונים לחבר"
+    },
+    {
+      "en": "a bummer",
+      "he": "באסה, משהו מבאס"
+    },
+    {
+      "en": "a blast",
+      "he": "כיף גדול"
+    },
+    {
+      "en": "I'm beat",
+      "he": "אני גמורה מעייפות",
+      "heM": "אני גמור מעייפות"
+    },
+    {
+      "en": "chill out",
+      "he": "להירגע"
+    },
+    {
+      "en": "freak out",
+      "he": "להילחץ מאוד, להיבהל"
+    },
+    {
+      "en": "mess up",
+      "he": "לפשל, לקלקל"
+    },
+    {
+      "en": "grab a bite",
+      "he": "לאכול משהו קטן, לחטוף ביס"
+    },
+    {
+      "en": "for real",
+      "he": "ברצינות, באמת"
+    },
+    {
+      "en": "you bet",
+      "he": "בטח, ברור"
+    },
+    {
+      "en": "gonna",
+      "he": "going to בדיבור מהיר — עומדים לעשות משהו",
+      "group": "spoken"
+    },
+    {
+      "en": "wanna",
+      "he": "want to בדיבור מהיר — רוצים לעשות משהו",
+      "group": "spoken"
+    },
+    {
+      "en": "gotta",
+      "he": "have got to בדיבור מהיר — חייבים",
+      "group": "spoken"
+    },
+    {
+      "en": "a big deal",
+      "he": "עניין גדול, סיפור גדול"
+    },
+    {
+      "en": "a couch potato",
+      "he": "בטטת כורסה — מי שיושב כל היום מול הטלוויזיה"
+    },
+    {
+      "en": "hold on",
+      "he": "רגע, חכו שנייה"
+    },
+    {
+      "en": "check it out",
+      "he": "בואו תראו, תראו את זה"
+    },
+    {
+      "en": "bucks",
+      "he": "דולרים"
+    },
+    {
+      "en": "broke",
+      "he": "בלי כסף בכלל"
+    },
+    {
+      "en": "no biggie",
+      "he": "לא נורא, לא סיפור"
+    },
+    {
+      "en": "take it easy",
+      "he": "תירגעי, קחי את זה בקלות — וגם דרך להגיד להתראות",
+      "heM": "תירגע, קח את זה בקלות — וגם דרך להגיד להתראות"
+    },
+    {
+      "en": "gotcha",
+      "he": "הבנתי"
+    },
+    {
+      "en": "nuts",
+      "he": "משוגע, מטורף"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Hey, what's up? I haven't seen you in ages.",
+      "he": "היי, מה קורה? מזמן לא ראיתי אותך.",
+      "blank": "what's up"
+    },
+    {
+      "en": "Oops, my bad. I thought the meeting was at three.",
+      "he": "אופס, טעות שלי. חשבתי שהפגישה בשלוש.",
+      "blank": "my bad"
+    },
+    {
+      "en": "The concert was awesome. You should have come.",
+      "he": "ההופעה הייתה מדהימה. היית צריכה לבוא.",
+      "heM": "ההופעה הייתה מדהימה. היית צריך לבוא.",
+      "blank": "awesome"
+    },
+    {
+      "en": "Is it cool if I bring a friend?",
+      "he": "זה בסדר אם אביא חברה?",
+      "blank": "cool"
+    },
+    {
+      "en": "Are you guys ready to order?",
+      "he": "אתם מוכנים להזמין?",
+      "blank": "you guys"
+    },
+    {
+      "en": "Dude, you won't believe what just happened.",
+      "he": "אחי, לא תאמין מה קרה עכשיו.",
+      "blank": "Dude"
+    },
+    {
+      "en": "The game was canceled? What a bummer.",
+      "he": "המשחק בוטל? איזו באסה.",
+      "blank": "a bummer"
+    },
+    {
+      "en": "We had a blast at the beach yesterday.",
+      "he": "היה לנו כיף גדול בים אתמול.",
+      "blank": "a blast"
+    },
+    {
+      "en": "I'm beat. I'm going straight to bed.",
+      "he": "אני גמורה. אני הולכת ישר לישון.",
+      "heM": "אני גמור. אני הולך ישר לישון.",
+      "blank": "I'm beat"
+    },
+    {
+      "en": "Chill out, we still have plenty of time.",
+      "he": "תירגעי, יש לנו עוד המון זמן.",
+      "heM": "תירגע, יש לנו עוד המון זמן.",
+      "blank": "Chill out"
+    },
+    {
+      "en": "Don't freak out, but I lost the car keys.",
+      "he": "אל תילחצי, אבל איבדתי את מפתחות האוטו.",
+      "heM": "אל תילחץ, אבל איבדתי את מפתחות האוטו.",
+      "blank": "freak out"
+    },
+    {
+      "en": "I don't want to mess up the presentation.",
+      "he": "אני לא רוצה לפשל במצגת.",
+      "blank": "mess up"
+    },
+    {
+      "en": "Let's grab a bite before the movie.",
+      "he": "בואו נאכל משהו קטן לפני הסרט.",
+      "blank": "grab a bite"
+    },
+    {
+      "en": "Are you for real? You're moving to New York?",
+      "he": "ברצינות? את עוברת לניו יורק?",
+      "heM": "ברצינות? אתה עובר לניו יורק?",
+      "blank": "for real"
+    },
+    {
+      "en": "Can you help me move on Sunday? You bet.",
+      "he": "תוכלי לעזור לי לעבור דירה ביום ראשון? בטח.",
+      "heM": "תוכל לעזור לי לעבור דירה ביום ראשון? בטח.",
+      "blank": "You bet"
+    },
+    {
+      "en": "I'm gonna call you back in five minutes.",
+      "he": "אני אחזור אלייך בעוד חמש דקות.",
+      "heM": "אני אחזור אליך בעוד חמש דקות.",
+      "blank": "gonna"
+    },
+    {
+      "en": "Do you wanna come with us?",
+      "he": "רוצה לבוא איתנו?",
+      "blank": "wanna"
+    },
+    {
+      "en": "Sorry, I gotta go. My bus is here.",
+      "he": "סליחה, אני חייבת לזוז. האוטובוס שלי הגיע.",
+      "heM": "סליחה, אני חייב לזוז. האוטובוס שלי הגיע.",
+      "blank": "gotta"
+    },
+    {
+      "en": "It's just a small scratch. It's not a big deal.",
+      "he": "זו רק שריטה קטנה. זה לא סיפור גדול.",
+      "blank": "a big deal"
+    },
+    {
+      "en": "Hold on, I can't find my phone.",
+      "he": "רגע, אני לא מוצאת את הטלפון שלי.",
+      "heM": "רגע, אני לא מוצא את הטלפון שלי.",
+      "blank": "Hold on"
+    },
+    {
+      "en": "Check it out! I fixed the bike myself.",
+      "he": "בואו תראו! תיקנתי את האופניים לבד.",
+      "blank": "Check it out"
+    },
+    {
+      "en": "I can't go out tonight. I'm broke.",
+      "he": "אני לא יכולה לצאת הערב. אין לי שקל.",
+      "heM": "אני לא יכול לצאת הערב. אין לי שקל.",
+      "blank": "broke"
+    },
+    {
+      "en": "You forgot the milk? No biggie, I'll get it tomorrow.",
+      "he": "שכחת את החלב? לא נורא, אקנה מחר.",
+      "blank": "No biggie"
+    },
+    {
+      "en": "Gotcha. I'll be there at eight.",
+      "he": "הבנתי. אהיה שם בשמונה.",
+      "blank": "Gotcha"
+    },
+    {
+      "en": "Are you nuts? It's freezing outside.",
+      "he": "השתגעת? קופא בחוץ.",
+      "blank": "nuts"
+    }
+  ]
+}

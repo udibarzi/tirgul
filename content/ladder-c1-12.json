@@ -1,0 +1,261 @@
+{
+  "id": "ladder-c1-12",
+  "name": "סלנג של סדרות ורשתות",
+  "icon": "📱",
+  "version": "1.0.0",
+  "type": "vocab",
+  "ladder": {
+    "level": "C1",
+    "unit": 12
+  },
+  "questionsPerSession": 20,
+  "words": [
+    {
+      "en": "ghost",
+      "he": "להיעלם למישהו — להפסיק לענות בלי הסבר"
+    },
+    {
+      "en": "low-key",
+      "he": "בשקט, בלי לעשות מזה עניין — וגם: די, קצת"
+    },
+    {
+      "en": "legit",
+      "he": "אמיתי, רציני, אמין"
+    },
+    {
+      "en": "I'm down",
+      "he": "אני בעניין, אני בפנים"
+    },
+    {
+      "en": "bail",
+      "he": "לבטל ברגע האחרון, להבריז"
+    },
+    {
+      "en": "hit me up",
+      "he": "דברי איתי, תכתבי לי",
+      "heM": "דבר איתי, תכתוב לי"
+    },
+    {
+      "en": "salty",
+      "he": "ממורמר, עצבני בגלל משהו קטן"
+    },
+    {
+      "en": "flex",
+      "he": "להשוויץ"
+    },
+    {
+      "en": "a no-brainer",
+      "he": "החלטה קלה — ברור מאליו"
+    },
+    {
+      "en": "nail it",
+      "he": "לעשות משהו בדיוק כמו שצריך"
+    },
+    {
+      "en": "vibe",
+      "he": "אווירה, תחושה של מקום או של אדם"
+    },
+    {
+      "en": "binge-watch",
+      "he": "לראות פרק אחרי פרק ברצף"
+    },
+    {
+      "en": "hangry",
+      "he": "רעבה ולכן עצבנית",
+      "heM": "רעב ולכן עצבני"
+    },
+    {
+      "en": "my go-to",
+      "he": "הבחירה הקבועה שלי"
+    },
+    {
+      "en": "sketchy",
+      "he": "חשוד, לא נראה בטוח"
+    },
+    {
+      "en": "cringe",
+      "he": "מביך — משהו שגורם להתכווץ"
+    },
+    {
+      "en": "on point",
+      "he": "מדויק, מושלם"
+    },
+    {
+      "en": "wing it",
+      "he": "לאלתר, בלי להתכונן"
+    },
+    {
+      "en": "take a rain check",
+      "he": "לדחות לפעם אחרת"
+    },
+    {
+      "en": "swamped",
+      "he": "מוצפת בעבודה",
+      "heM": "מוצף בעבודה"
+    },
+    {
+      "en": "zone out",
+      "he": "להתנתק, לרחף"
+    },
+    {
+      "en": "cheesy",
+      "he": "קיטשי, מתוק מדי"
+    },
+    {
+      "en": "pumped",
+      "he": "נלהבת, מלאת התרגשות",
+      "heM": "נלהב, מלא התרגשות"
+    },
+    {
+      "en": "bummed out",
+      "he": "מבואסת",
+      "heM": "מבואס"
+    },
+    {
+      "en": "a glow-up",
+      "he": "שינוי גדול לטובה — במראה או בביטחון"
+    },
+    {
+      "en": "spill the tea",
+      "he": "לספר את הרכילות, לספר מה קרה"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "We texted for weeks. I hope he doesn't ghost me.",
+      "he": "התכתבנו שבועות. אני מקווה שהוא לא ייעלם לי.",
+      "blank": "ghost"
+    },
+    {
+      "en": "I'm low-key excited about the trip.",
+      "he": "אני די מתרגשת מהטיול, בלי לעשות מזה עניין.",
+      "heM": "אני די מתרגש מהטיול, בלי לעשות מזה עניין.",
+      "blank": "low-key"
+    },
+    {
+      "en": "Is this website legit? The prices look too good.",
+      "he": "האתר הזה אמין? המחירים נראים טובים מדי.",
+      "blank": "legit"
+    },
+    {
+      "en": "Pizza tonight? I'm down.",
+      "he": "פיצה הערב? אני בעניין.",
+      "blank": "I'm down"
+    },
+    {
+      "en": "Sorry, I have to bail tonight. I'm exhausted.",
+      "he": "סליחה, אני חייבת לבטל הערב. אני מותשת.",
+      "heM": "סליחה, אני חייב לבטל הערב. אני מותש.",
+      "blank": "bail"
+    },
+    {
+      "en": "Hit me up when you get to town.",
+      "he": "דברי איתי כשאת מגיעה לעיר.",
+      "heM": "דבר איתי כשאתה מגיע לעיר.",
+      "blank": "Hit me up"
+    },
+    {
+      "en": "He's still salty about losing the game.",
+      "he": "הוא עדיין ממורמר שהפסיד במשחק.",
+      "blank": "salty"
+    },
+    {
+      "en": "She only posts those photos to flex.",
+      "he": "היא מעלה את התמונות האלה רק כדי להשוויץ.",
+      "blank": "flex"
+    },
+    {
+      "en": "Free shipping and a lower price? It's a no-brainer.",
+      "he": "משלוח חינם ומחיר נמוך יותר? זה ברור מאליו.",
+      "blank": "a no-brainer"
+    },
+    {
+      "en": "Don't worry about the speech. You're going to nail it.",
+      "he": "אל תדאגי בקשר לנאום. את תעשי את זה בדיוק כמו שצריך.",
+      "heM": "אל תדאג בקשר לנאום. אתה תעשה את זה בדיוק כמו שצריך.",
+      "blank": "nail it"
+    },
+    {
+      "en": "I love this coffee shop. It has such a good vibe.",
+      "he": "אני אוהבת את בית הקפה הזה. יש בו אווירה ממש טובה.",
+      "heM": "אני אוהב את בית הקפה הזה. יש בו אווירה ממש טובה.",
+      "blank": "vibe"
+    },
+    {
+      "en": "Let's binge-watch the whole season this weekend.",
+      "he": "בואו נראה את כל העונה ברצף בסוף השבוע.",
+      "blank": "binge-watch"
+    },
+    {
+      "en": "I get hangry if I skip lunch.",
+      "he": "אני נהיית עצבנית מרעב אם אני מדלגת על ארוחת צהריים.",
+      "heM": "אני נהיה עצבני מרעב אם אני מדלג על ארוחת צהריים.",
+      "blank": "hangry"
+    },
+    {
+      "en": "When guests come, lasagna is my go-to.",
+      "he": "כשבאים אורחים, לזניה היא הבחירה הקבועה שלי.",
+      "blank": "my go-to"
+    },
+    {
+      "en": "That parking lot looks sketchy at night.",
+      "he": "החניון הזה נראה חשוד בלילה.",
+      "blank": "sketchy"
+    },
+    {
+      "en": "My old photos are so cringe.",
+      "he": "התמונות הישנות שלי כל כך מביכות.",
+      "blank": "cringe"
+    },
+    {
+      "en": "Your outfit is on point today.",
+      "he": "הלבוש שלך מושלם היום.",
+      "blank": "on point"
+    },
+    {
+      "en": "I didn't prepare, so I'll just wing it.",
+      "he": "לא התכוננתי, אז פשוט אאלתר.",
+      "blank": "wing it"
+    },
+    {
+      "en": "Can I take a rain check? I'm busy tonight.",
+      "he": "אפשר לדחות לפעם אחרת? אני עסוקה הערב.",
+      "heM": "אפשר לדחות לפעם אחרת? אני עסוק הערב.",
+      "blank": "take a rain check"
+    },
+    {
+      "en": "I'm swamped at work this week.",
+      "he": "אני מוצפת בעבודה השבוע.",
+      "heM": "אני מוצף בעבודה השבוע.",
+      "blank": "swamped"
+    },
+    {
+      "en": "I always zone out in long meetings.",
+      "he": "אני תמיד מרחפת בישיבות ארוכות.",
+      "heM": "אני תמיד מרחף בישיבות ארוכות.",
+      "blank": "zone out"
+    },
+    {
+      "en": "The movie was cheesy, but I cried anyway.",
+      "he": "הסרט היה קיטשי, אבל בכיתי בכל זאת.",
+      "blank": "cheesy"
+    },
+    {
+      "en": "I'm so pumped for the concert tomorrow.",
+      "he": "אני כל כך מתרגשת לקראת ההופעה מחר.",
+      "heM": "אני כל כך מתרגש לקראת ההופעה מחר.",
+      "blank": "pumped"
+    },
+    {
+      "en": "She was bummed out when the trip was canceled.",
+      "he": "היא הייתה מבואסת כשהטיול בוטל.",
+      "blank": "bummed out"
+    },
+    {
+      "en": "Come on, spill the tea. What happened at the party?",
+      "he": "נו, ספרי כבר. מה קרה במסיבה?",
+      "heM": "נו, ספר כבר. מה קרה במסיבה?",
+      "blank": "spill the tea"
+    }
+  ]
+}
